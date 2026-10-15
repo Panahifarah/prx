@@ -1,0 +1,11 @@
+[Unit]
+Description=Periodically re-apply prx proxy routing (handles DHCP/gateway changes)
+
+[Timer]
+Unit=prx-reapply.service
+OnBootSec=1min
+OnUnitActiveSec=5min
+Persistent=false
+
+[Install]
+WantedBy=timers.target
