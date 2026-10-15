@@ -1,0 +1,15 @@
+# Build artifacts
+/bin/
+/dist/
+/prx
+/prx-helper
+
+# Test / scratch
+*.out
+*.test
+/coverage.txt
+
+# Editor
+.idea/
+.vscode/
+*.swp
