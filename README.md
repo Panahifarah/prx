@@ -343,9 +343,9 @@ state.
 
 ---
 
-## Author
+## Developer and Contributor
 
-- **Amir Husayn Panahifar** &lt;ahp@panahifar.ir&gt; — author and maintainer.
+- **Amir Husayn Panahifar** &lt;ahp@panahifar.ir&gt; — developer, contributor, author, and maintainer.
 
 Contributions are welcome.
 
