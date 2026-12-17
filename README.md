@@ -50,7 +50,7 @@ for SSH on any port and for any other inbound service.
 ### From source
 
 ```sh
-git clone https://github.com/example/prx
+git clone https://github.com/Panahifarah/prx
 cd prx
 make build            # produces bin/prx and bin/prx-helper
 sudo make install     # installs binaries, man pages, polkit policy and systemd units
